@@ -2,6 +2,30 @@
 <html lang="ru" data-type="service" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<!-- Яндекс Метрика: посещаемость сайта -->
+<script>
+(() => {
+  if (location.protocol !== 'https:' || location.hostname !== 'asqenzy.github.io') return;
+
+  const counterId = 114964996;
+  window.ym = window.ym || function () {
+    (window.ym.a ||= []).push(arguments);
+  };
+  window.ym.l = Date.now();
+  window.ym(counterId, 'init', {
+    ssr: true,
+    webvisor: false,
+    accurateTrackBounce: true,
+    referrer: document.referrer,
+    url: location.href
+  });
+
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + counterId;
+  document.head.append(tag);
+})();
+</script>
 <script>
 const CONTACTS = Object.freeze({"direct":"https://t.me/Asqenzy","channel":"https://t.me/creatorofsites","handle":"@Asqenzy"});
 const LIBRARIES = Object.freeze({motion:"https://cdn.jsdelivr.net/npm/motion@12.23.24/dist/motion.js"});
